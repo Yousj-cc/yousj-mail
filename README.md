@@ -19,3 +19,7 @@ Use your full email address as the username. Port 2525 is used instead of the us
 
 - Postfix + Dovecot + OpenDKIM on a lightweight VPS
 - SPF, DKIM and DMARC all enabled
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
